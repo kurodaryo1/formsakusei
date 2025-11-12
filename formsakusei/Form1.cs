@@ -2,7 +2,18 @@ namespace formsakusei
 {
     public partial class Form1 : Form
     {
-
+        /***********************************************************
+         * 2025/11/12 レビュー実施者 新上
+         * 【下記レビュー内容】
+         * ●実装において
+         * ・カリキュラムにて指定された条件をすべて満たしており、問題なしです。
+         * ・UIに関しても簡易ではあるが、必要最低限のフォーマットは整えられているので問題ないかと思います。
+         * ●ソースコードにおいて
+         * ・簡潔にまとめられており素晴らしいです！
+         * ・特段指摘するほどの問題はないのですが、下記に+aの向上として敢えてゆうのであればを記載します。
+         * 　- 「label1_Click」メソッドや、行目の「textBox2_TextChanged」メソッドなどの不必要なメソッドを削除しておくと尚よい。
+         * 　- 主要なメソッドなどは「///」とスラッシュを3回書くとメソッド用のコメントアウトができるので、それを使う癖をつけると尚よい。
+         ***********************************************************/
 
         public Form1()
         {
@@ -68,6 +79,7 @@ namespace formsakusei
             }
         }
 
+
         private void Button2_Click(object sender, EventArgs e)
         {
             string input = textBox2.Text ?? string.Empty;
@@ -85,7 +97,10 @@ namespace formsakusei
             }
         }
 
-        // 入力内容チェックメソッド（要件）
+        /// <summary>
+        /// 入力内容チェックメソッド（要件）
+        /// </summary>
+        /// <param name="input">ユーザーの入力値</param>
         private void CheckInputContents(string input)
         {
             // 「山」「海」が含まれているか判定（単純な部分一致）
